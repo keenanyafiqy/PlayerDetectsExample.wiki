@@ -1,3 +1,4 @@
+# General
 When a player picked a block, it will appear a message in console like: `Steve picked up block!`
 
 # Other topics
