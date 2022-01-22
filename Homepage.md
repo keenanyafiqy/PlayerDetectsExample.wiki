@@ -1,6 +1,6 @@
 This is an homepage wiki of PlayerDetect Example.
 
-Check another topics here!
+Check all topics here!
 
 # Beds Topic
 - [Player Enter Beds](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Enter-Beds)
