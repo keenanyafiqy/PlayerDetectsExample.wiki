@@ -3,4 +3,4 @@ When a player placed their water bucket or lava bucket, it will appear a message
 
 # Other topics
 
-Check [Player Bucket Fill](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket-Fill) and [Player Bucket](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket) too for this topics
+Check [Player Bucket Fill](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket-Fill) too for this topics
