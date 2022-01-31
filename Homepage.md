@@ -11,5 +11,4 @@ Check all topics here!
 
 # Bucket Topics
 - [Player Bucket Fill](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket-Fill)
-- [Player Bucket](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket)
 - [Player Bucket Empty](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket-Empty)
