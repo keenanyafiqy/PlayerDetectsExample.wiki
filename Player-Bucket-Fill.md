@@ -6,4 +6,4 @@ When a player filling their bucket, it will appear a message in console like: `S
 
 # Other topics
 
-Check [Player Bucket Empty](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket-Empty) and [Player Bucket](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket) too for this topics
+Check [Player Bucket Empty](https://github.com/keenanyafiqy/PlayerDetectsExample/wiki/Player-Bucket-Empty) too for this topics
